@@ -73,7 +73,7 @@
   },
   {
     "year": 1981,
-    "date": "1981-12-05",
+    "date": "1981-12-12",
     "title": "Physical",
     "artist": "Olivia Newton-John",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/2b/56/a3/2b56a32a-acbb-3a86-3e54-53ed7491bb5c/00792755902158_Cover.jpg/600x600bb.jpg",
@@ -145,15 +145,15 @@
   },
   {
     "year": 1987,
-    "date": "1987-12-05",
-    "title": "Heaven Is A Place On Earth",
-    "artist": "Belinda Carlisle",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/48/88/82/48888281-17b1-4fd5-9573-95eb2acb0b9d/06UMGIM07185.rgb.jpg/600x600bb.jpg",
+    "date": "1987-12-12",
+    "title": "Faith",
+    "artist": "George Michael",
+    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/47/55/0c/47550cd6-7ef5-bf86-c194-c7695d63c759/dj.xuditatj.jpg/600x600bb.jpg",
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 1987.",
-    "spotify": "https://open.spotify.com/search/Heaven%20Is%20A%20Place%20On%20Earth%20Belinda%20Carlisle",
-    "youtube": "https://www.youtube.com/results?search_query=Heaven%20Is%20A%20Place%20On%20Earth%20Belinda%20Carlisle"
+    "spotify": "https://open.spotify.com/search/Faith%20George%20Michael",
+    "youtube": "https://www.youtube.com/results?search_query=Faith%20George%20Michael"
   },
   {
     "year": 1988,
@@ -205,7 +205,7 @@
   },
   {
     "year": 1992,
-    "date": "1992-12-05",
+    "date": "1992-12-12",
     "title": "I Will Always Love You",
     "artist": "Whitney Houston",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/82/f3/e9/82f3e968-8174-c5eb-7fc5-36384d050129/dj.mdauihuy.jpg/600x600bb.jpg",
@@ -277,7 +277,7 @@
   },
   {
     "year": 1998,
-    "date": "1998-12-05",
+    "date": "1998-12-12",
     "title": "I'm Your Angel",
     "artist": "R. Kelly & Celine Dion",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music19/v4/72/6d/05/726d056a-d97e-fd41-b537-f48a15caecd2/mzm.nlqaqvhb.jpg/600x600bb.jpg",
@@ -409,7 +409,7 @@
   },
   {
     "year": 2009,
-    "date": "2009-12-05",
+    "date": "2009-12-12",
     "title": "Empire State Of Mind",
     "artist": "Jay-Z + Alicia Keys",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music128/v4/b7/77/66/b77766d8-c73f-8a5d-376d-926db33475f7/884977002508.jpg/600x600bb.jpg",
@@ -481,10 +481,10 @@
   },
   {
     "year": 2015,
-    "date": "2015-12-05",
+    "date": "2015-12-12",
     "title": "Hello",
     "artist": "Adele",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/08/8c/24/088c2405-2e33-801b-5c38-e967f2c01e69/191404113974.png/600x600bb.jpg",
+    "coverArt": null,
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2015.",
@@ -532,7 +532,7 @@
     "date": "2019-12-07",
     "title": "Circles",
     "artist": "Post Malone",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/1b/1b/7b1b1b0b-7ce2-b223-f9e0-8e36abe51877/19UMGIM78325.rgb.jpg/600x600bb.jpg",
+    "coverArt": null,
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2019.",
@@ -541,22 +541,22 @@
   },
   {
     "year": 2020,
-    "date": "2020-12-05",
-    "title": "Life Goes On",
-    "artist": "BTS",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/22/f3/8f/22f38fb9-1690-326a-d891-7aa946c2b06f/195497623273_Cover.jpg/600x600bb.jpg",
+    "date": "2020-12-12",
+    "title": "Mood",
+    "artist": "24kGoldn Featuring iann dior",
+    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/ac/fe/35/acfe3571-3872-92c6-e208-072fe362d7c3/886449095070.jpg/600x600bb.jpg",
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2020.",
-    "spotify": "https://open.spotify.com/search/Life%20Goes%20On%20BTS",
-    "youtube": "https://www.youtube.com/results?search_query=Life%20Goes%20On%20BTS"
+    "spotify": "https://open.spotify.com/search/Mood%2024kGoldn%20Featuring%20iann%20dior",
+    "youtube": "https://www.youtube.com/results?search_query=Mood%2024kGoldn%20Featuring%20iann%20dior"
   },
   {
     "year": 2021,
     "date": "2021-12-11",
     "title": "Easy On Me",
     "artist": "Adele",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/73/6d/7c/736d7cfb-c79d-c9a9-4170-5e71d008dea1/886449666430.jpg/600x600bb.jpg",
+    "coverArt": null,
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2021.",
@@ -580,7 +580,7 @@
     "date": "2023-12-09",
     "title": "Rockin' Around The Christmas Tree",
     "artist": "Brenda Lee",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/d4/ea/6b/d4ea6b89-f9ac-f476-270d-66931315bc4c/06UMGIM02727.rgb.jpg/600x600bb.jpg",
+    "coverArt": null,
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2023.",
@@ -613,14 +613,14 @@
   },
   {
     "year": 2026,
-    "date": "2026-12-05",
-    "title": "Choosin' Texas",
-    "artist": "Ella Langley",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/e2/91/4d/e2914d0a-7f1d-f04c-fbf4-c50b38548838/196873638690.jpg/600x600bb.jpg",
+    "date": "2026-12-12",
+    "title": "All I Want For Christmas Is You",
+    "artist": "Mariah Carey",
+    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg",
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2026.",
-    "spotify": "https://open.spotify.com/search/Choosin'%20Texas%20Ella%20Langley",
-    "youtube": "https://www.youtube.com/results?search_query=Choosin'%20Texas%20Ella%20Langley"
+    "spotify": "https://open.spotify.com/search/All%20I%20Want%20For%20Christmas%20Is%20You%20Mariah%20Carey",
+    "youtube": "https://www.youtube.com/results?search_query=All%20I%20Want%20For%20Christmas%20Is%20You%20Mariah%20Carey"
   }
 ]
