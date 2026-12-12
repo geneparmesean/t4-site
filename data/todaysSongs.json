@@ -40,7 +40,7 @@
     "date": "1978-12-09",
     "title": "Le Freak",
     "artist": "Chic",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/23/5b/b2/235bb2c3-abaa-22e2-753d-afa8b1806dfe/603497853588.jpg/600x600bb.jpg",
+    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music2/v4/9a/48/8d/9a488d1f-3257-38e7-110a-b0ab9a58bee9/081227323325.jpg/600x600bb.jpg",
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 1978.",
@@ -49,7 +49,7 @@
   },
   {
     "year": 1979,
-    "date": "1979-12-08",
+    "date": "1979-12-15",
     "title": "Babe",
     "artist": "Styx",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/69/4d/52/694d5298-12a3-0070-e051-352496c0b406/00075021323926.rgb.jpg/600x600bb.jpg",
@@ -109,7 +109,7 @@
   },
   {
     "year": 1984,
-    "date": "1984-12-08",
+    "date": "1984-12-15",
     "title": "Out Of Touch",
     "artist": "Daryl Hall John Oates",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/9b/30/4c/9b304cad-7427-b463-6bf7-8c1cf4fae484/078636931920.jpg/600x600bb.jpg",
@@ -121,7 +121,7 @@
   },
   {
     "year": 1985,
-    "date": "1985-12-07",
+    "date": "1985-12-14",
     "title": "Broken Wings",
     "artist": "Mr. Mister",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/10/ba/dc/10badcf7-1e8d-fe26-1bff-8cb07cbd4962/mzi.vpqvxfya.jpg/600x600bb.jpg",
@@ -181,7 +181,7 @@
   },
   {
     "year": 1990,
-    "date": "1990-12-08",
+    "date": "1990-12-15",
     "title": "Because I Love You (The Postman Song)",
     "artist": "Stevie B",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/de/86/6b/de866bb0-474a-b6ae-b41c-6aacb8636029/ticket.evifdsnq.jpg/600x600bb.jpg",
@@ -193,7 +193,7 @@
   },
   {
     "year": 1991,
-    "date": "1991-12-07",
+    "date": "1991-12-14",
     "title": "Black Or White",
     "artist": "Michael Jackson",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/3d/9d/38/3d9d3811-71f0-3a0e-1ada-3004e56ff852/827969428726.jpg/600x600bb.jpg",
@@ -253,7 +253,7 @@
   },
   {
     "year": 1996,
-    "date": "1996-12-07",
+    "date": "1996-12-14",
     "title": "Un-Break My Heart",
     "artist": "Toni Braxton",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music/87/8d/72/mzi.baogxofm.jpg/600x600bb.jpg",
@@ -313,19 +313,19 @@
   },
   {
     "year": 2001,
-    "date": "2001-12-08",
-    "title": "Family Affair",
-    "artist": "Mary J. Blige",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/bc/ba/dd/bcbadd95-9fff-b93e-b03c-84d11e9382e2/06UMGIM00908.rgb.jpg/600x600bb.jpg",
+    "date": "2001-12-15",
+    "title": "U Got It Bad",
+    "artist": "Usher",
+    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e7/1f/06/e71f062b-71c8-3b06-49d3-a0842a759684/078221471527.jpg/600x600bb.jpg",
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2001.",
-    "spotify": "https://open.spotify.com/search/Family%20Affair%20Mary%20J.%20Blige",
-    "youtube": "https://www.youtube.com/results?search_query=Family%20Affair%20Mary%20J.%20Blige"
+    "spotify": "https://open.spotify.com/search/U%20Got%20It%20Bad%20Usher",
+    "youtube": "https://www.youtube.com/results?search_query=U%20Got%20It%20Bad%20Usher"
   },
   {
     "year": 2002,
-    "date": "2002-12-07",
+    "date": "2002-12-14",
     "title": "Lose Yourself",
     "artist": "Eminem",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/08/23/fc/0823fcd9-cb44-695b-32bf-b3bf51d9f800/00606949351229.rgb.jpg/600x600bb.jpg",
@@ -385,7 +385,7 @@
   },
   {
     "year": 2007,
-    "date": "2007-12-08",
+    "date": "2007-12-15",
     "title": "No One",
     "artist": "Alicia Keys",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/c7/88/df/c788dffe-d06f-8923-ad61-a6194daf6616/888880809919.jpg/600x600bb.jpg",
@@ -424,7 +424,7 @@
     "date": "2010-12-11",
     "title": "Raise Your Glass",
     "artist": "P!nk",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/0f/be/ac/0fbeace5-d5cc-2098-cfbe-7267051e05ef/886444630818.jpg/600x600bb.jpg",
+    "coverArt": null,
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2010.",
@@ -445,7 +445,7 @@
   },
   {
     "year": 2012,
-    "date": "2012-12-08",
+    "date": "2012-12-15",
     "title": "Diamonds",
     "artist": "Rihanna",
     "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/a0/1a/10/a01a1080-7b1d-e475-a03c-394e5cbba66c/12UMGIM53876.rgb.jpg/600x600bb.jpg",
@@ -457,15 +457,15 @@
   },
   {
     "year": 2013,
-    "date": "2013-12-07",
-    "title": "Royals",
-    "artist": "Lorde",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/b9/e2/d0/b9e2d0af-8ce2-e078-d4e2-eccf24d7e206/12UMGIM55707.rgb.jpg/600x600bb.jpg",
+    "date": "2013-12-14",
+    "title": "Wrecking Ball",
+    "artist": "Miley Cyrus",
+    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/e3/e0/84/e3e08400-2d03-75f9-6b8b-a3345452aa98/886444197816.jpg/600x600bb.jpg",
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2013.",
-    "spotify": "https://open.spotify.com/search/Royals%20Lorde",
-    "youtube": "https://www.youtube.com/results?search_query=Royals%20Lorde"
+    "spotify": "https://open.spotify.com/search/Wrecking%20Ball%20Miley%20Cyrus",
+    "youtube": "https://www.youtube.com/results?search_query=Wrecking%20Ball%20Miley%20Cyrus"
   },
   {
     "year": 2014,
@@ -517,27 +517,27 @@
   },
   {
     "year": 2018,
-    "date": "2018-12-08",
-    "title": "Sicko Mode",
-    "artist": "Travis Scott",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/e7/49/8f/e7498f65-df8f-bead-d6e3-2a8d4d642a79/886447235317.jpg/600x600bb.jpg",
+    "date": "2018-12-15",
+    "title": "Thank U, Next",
+    "artist": "Ariana Grande",
+    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/bb/69/07/bb6907de-8ad4-970b-3311-121320e1bf9c/19UMGIM03691.rgb.jpg/600x600bb.jpg",
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2018.",
-    "spotify": "https://open.spotify.com/search/Sicko%20Mode%20Travis%20Scott",
-    "youtube": "https://www.youtube.com/results?search_query=Sicko%20Mode%20Travis%20Scott"
+    "spotify": "https://open.spotify.com/search/Thank%20U%2C%20Next%20Ariana%20Grande",
+    "youtube": "https://www.youtube.com/results?search_query=Thank%20U%2C%20Next%20Ariana%20Grande"
   },
   {
     "year": 2019,
-    "date": "2019-12-07",
-    "title": "Circles",
-    "artist": "Post Malone",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/7b/1b/1b/7b1b1b0b-7ce2-b223-f9e0-8e36abe51877/19UMGIM78325.rgb.jpg/600x600bb.jpg",
+    "date": "2019-12-14",
+    "title": "Heartless",
+    "artist": "The Weeknd",
+    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/2b/b9/fe/2bb9fef5-d7f3-8345-25a9-db0e79fde4e4/20UMGIM11048.rgb.jpg/600x600bb.jpg",
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2019.",
-    "spotify": "https://open.spotify.com/search/Circles%20Post%20Malone",
-    "youtube": "https://www.youtube.com/results?search_query=Circles%20Post%20Malone"
+    "spotify": "https://open.spotify.com/search/Heartless%20The%20Weeknd",
+    "youtube": "https://www.youtube.com/results?search_query=Heartless%20The%20Weeknd"
   },
   {
     "year": 2020,
@@ -589,15 +589,15 @@
   },
   {
     "year": 2024,
-    "date": "2024-12-07",
-    "title": "Squabble Up",
-    "artist": "Kendrick Lamar",
-    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/54/28/14/54281424-eece-0935-299d-fdd2ab403f92/24UM1IM28978.rgb.jpg/600x600bb.jpg",
+    "date": "2024-12-14",
+    "title": "All I Want For Christmas Is You",
+    "artist": "Mariah Carey",
+    "coverArt": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/c6/b7/27/c6b727f7-3a32-6b43-cee2-05bb71daf1cf/dj.itfmdeif.jpg/600x600bb.jpg",
     "weeksAtNumberOne": 0,
     "daysAtNumberOne": 0,
     "fact": "#1 on Billboard Hot 100 on this day in 2024.",
-    "spotify": "https://open.spotify.com/search/Squabble%20Up%20Kendrick%20Lamar",
-    "youtube": "https://www.youtube.com/results?search_query=Squabble%20Up%20Kendrick%20Lamar"
+    "spotify": "https://open.spotify.com/search/All%20I%20Want%20For%20Christmas%20Is%20You%20Mariah%20Carey",
+    "youtube": "https://www.youtube.com/results?search_query=All%20I%20Want%20For%20Christmas%20Is%20You%20Mariah%20Carey"
   },
   {
     "year": 2025,
